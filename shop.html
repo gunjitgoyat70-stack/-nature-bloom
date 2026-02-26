@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — NatureBloom 🌿</title>
+    <meta name="description"
+        content="Browse NatureBloom's collection of herbal skincare, hair care & wellness products. Plant-powered, cruelty-free." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="page-transition"></div>
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo"><span>🌿</span> NatureBloom</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+                <a href="shop.html" class="cart-icon" aria-label="Cart">
+                    🛒 <span class="cart-count">0</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="reveal">Our Collection 🌸</h1>
+            <p class="reveal">Plant-powered essentials for your skin, hair, and soul.</p>
+        </div>
+    </section>
+
+    <!-- ============ SHOP SECTION ============ -->
+    <section class="section-pad">
+        <div class="container">
+
+            <!-- Filters -->
+            <div class="filter-bar reveal">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="skincare">Skin Care 🧴</button>
+                <button class="filter-btn" data-filter="haircare">Hair Care 💆</button>
+                <button class="filter-btn" data-filter="wellness">Wellness 🍵</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid stagger-children">
+
+                <!-- Product 1 -->
+                <div class="product-card reveal" data-id="p1" data-category="skincare">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=500&q=80"
+                            alt="Herbal Glow Serum" />
+                        <span class="product-tag">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Herbal Glow Serum</h3>
+                        <p class="price">$34.99</p>
+                        <button class="btn-cart">Add to Cart 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal" data-id="p2" data-category="haircare">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&q=80"
+                            alt="Rosemary Hair Oil" />
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Rosemary Hair Oil</h3>
+                        <p class="price">$28.99</p>
+                        <button class="btn-cart">Add to Cart 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal" data-id="p3" data-category="wellness">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=500&q=80"
+                            alt="Calming Tea Blend" />
+                        <span class="product-tag">Popular</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Calming Tea Blend</h3>
+                        <p class="price">$18.99</p>
+                        <button class="btn-cart">Add to Cart 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card reveal" data-id="p4" data-category="skincare">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1570194065650-d99fb4ee0bac?w=500&q=80"
+                            alt="Aloe Moisturizer" />
+                    </div>
+                    <div class="product-info">
+                        <h3>Aloe Moisturizer</h3>
+                        <p class="price">$24.99</p>
+                        <button class="btn-cart">Add to Cart 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card reveal" data-id="p5" data-category="skincare">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=500&q=80"
+                            alt="Turmeric Face Mask" />
+                        <span class="product-tag">Trending</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Turmeric Face Mask</h3>
+                        <p class="price">$22.99 <span class="old">$29.99</span></p>
+                        <button class="btn-cart">Add to Cart 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card reveal" data-id="p6" data-category="haircare">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=500&q=80"
+                            alt="Coconut Hair Butter" />
+                    </div>
+                    <div class="product-info">
+                        <h3>Coconut Hair Butter</h3>
+                        <p class="price">$26.99</p>
+                        <button class="btn-cart">Add to Cart 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card reveal" data-id="p7" data-category="wellness">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1597481499750-3bc118b2d76d?w=500&q=80"
+                            alt="Lavender Sleep Drops" />
+                        <span class="product-tag">Staff Pick</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lavender Sleep Drops</h3>
+                        <p class="price">$32.99</p>
+                        <button class="btn-cart">Add to Cart 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card reveal" data-id="p8" data-category="wellness">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&q=80"
+                            alt="Detox Green Elixir" />
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Detox Green Elixir</h3>
+                        <p class="price">$19.99</p>
+                        <button class="btn-cart">Add to Cart 🛒</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo"><span>🌿</span> NatureBloom</a>
+                    <p>Herbal skincare &amp; wellness for the modern generation. Plant-powered, cruelty-free, and made
+                        with love.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <a href="shop.html">All Products</a>
+                    <a href="shop.html">Skin Care</a>
+                    <a href="shop.html">Hair Care</a>
+                    <a href="shop.html">Wellness</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="about.html">Our Story</a>
+                    <a href="about.html">Mission</a>
+                    <a href="about.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="TikTok">🎵</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 NatureBloom. All rights reserved. Made with 🌿
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
